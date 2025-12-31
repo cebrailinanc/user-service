@@ -47,6 +47,7 @@ public class UserService {
         // Eski user’ın alanlarını Yeni gelen değerlerle değiştirdik.
         user.setName(NewUser.getName());
         user.setEmail(NewUser.getEmail());
+        user.setAddress(NewUser.getAddress());
         return userRepository.save(user);
     }
 
