@@ -1,9 +1,8 @@
-package com.example.user_service.controller;
+package com.example.userservice.controller;
 
 
-import com.example.user_service.entity.User;
-import com.example.user_service.service.UserService;
-import org.springframework.beans.factory.annotation.Autowired;
+import com.example.userservice.entity.User;
+import com.example.userservice.service.UserService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
